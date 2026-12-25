@@ -10,13 +10,3 @@ if (navigator.share) {
   share.hidden = false
   share.addEventListener('click', () => navigator.share({ title: document.title, url: location.href.split('#')[0] }).catch(() => {}))
 }
-
-// Stops the characters.
-const still = document.querySelector('.still-btn')
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  still.hidden = false
-  still.addEventListener('click', () => {
-    const on = document.documentElement.classList.toggle('still')
-    still.setAttribute('aria-pressed', String(on))
-  })
-}
