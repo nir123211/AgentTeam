@@ -94,6 +94,10 @@ a { color: var(--link); text-underline-offset: .2em; }
 [data-who='trips'] { background-image: url(img/crew-trips.png); }
 [data-who='tutor'] { background-image: url(img/crew-tutor.png); }
 [data-who='secretary'] { background-image: url(img/crew-secretary.png); }
+[data-who='designer'] { background-image: url(img/crew-designer.png); }
+[data-who='developer'] { background-image: url(img/crew-developer.png); }
+[data-who='writer'] { background-image: url(img/crew-writer.png); }
+[data-who='tester'] { background-image: url(img/crew-tester.png); }
 
 /* The team walks in along the top of the window, then each settles into a pose */
 .stage { margin-top: 12px; }
@@ -130,6 +134,10 @@ a { color: var(--link); text-underline-offset: .2em; }
 .loop .lead { margin-top: 12px; max-width: none; }
 .duo { display: grid; grid-template-columns: 1024fr 760fr; gap: 32px; margin-top: 36px; }
 
+.hire { background: var(--sky); }
+.hire .lead { margin-top: 12px; max-width: none; }
+.hire-row { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 64px; align-items: center; margin-top: 36px; }
+
 .before { background: var(--room-1); }
 .facts { display: grid; gap: 18px; margin-top: 16px; }
 .facts li { position: relative; padding-inline-start: 26px; color: var(--ink-2); }
@@ -156,7 +164,9 @@ details p { padding-bottom: 14px; color: var(--ink-2); }
 
 @media (max-width: 960px) {
   .split { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .split .shot { width: 100%; max-width: 380px; margin-inline: auto; }
+  .split .shot, .hire-row .shot { width: 100%; max-width: 380px; margin-inline: auto; }
+  .hire-row { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .hire-row > div { width: 100%; max-width: 640px; margin-inline: auto; }
 }
 @media (max-width: 700px) {
   .duo { grid-template-columns: minmax(0, 1fr); }
