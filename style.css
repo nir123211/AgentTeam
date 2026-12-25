@@ -62,7 +62,6 @@ a { color: var(--link); text-underline-offset: .2em; }
 .keep { white-space: nowrap; }
 .skip { position: absolute; inset-inline-start: 16px; top: -60px; background: var(--card); padding: 10px 16px; border-radius: 10px; z-index: 5; }
 .skip:focus { top: 12px; }
-.on-phone { display: none; }
 
 /* Top and first screen */
 .top { display: flex; justify-content: end; padding-block: 16px; }
@@ -76,8 +75,6 @@ a { color: var(--link); text-underline-offset: .2em; }
 .btn:hover { background: var(--accent-hover); }
 .btn:active { translate: 0 3px; box-shadow: 0 1px 0 #1b47b0; }
 .get { text-align: center; }
-.fine { margin-top: 14px; font-size: 1rem; color: var(--ink-2); }
-.share { font: 600 1rem/1 'Assistant', sans-serif; margin-top: 10px; padding: 12px 18px; color: var(--link); background: none; border: 1.5px solid currentColor; border-radius: 14px; cursor: pointer; }
 
 /* Sprites: a 160 x 576 sheet of 32 px cells; --row picks the pose, --n its frames */
 .sp { --n: 1; --row: 12; display: block; flex: none; width: calc(32px * var(--px)); height: calc(32px * var(--px)); background: 0 calc(-32px * var(--px) * var(--row)) / calc(160px * var(--px)) auto no-repeat; image-rendering: pixelated; animation: frames var(--t, 1s) steps(var(--n)) infinite; }
@@ -178,7 +175,6 @@ details p { padding-bottom: 14px; color: var(--ink-2); }
   .name { gap: 14px; }
   .tagline { margin-top: 10px; }
   .btn { display: block; padding-block: 17px; }
-  .fine { margin-top: 12px; line-height: 1.4; }
   .stage { margin-top: 10px; }
   .crew { padding-inline: 0; }
   .crew b { font-size: .9375rem; }
@@ -186,9 +182,4 @@ details p { padding-bottom: 14px; color: var(--ink-2); }
   .again { flex-direction: column; align-items: center; gap: 0; }
   .again .sp { margin-bottom: 0; }
   .again .get { width: 100%; border-top: 8px solid var(--slab); padding-top: 20px; }
-}
-@media (max-width: 700px), (hover: none) and (pointer: coarse) {
-  .on-pc { display: none; }
-  .on-phone:not([hidden]) { display: block; }
-  .share.on-phone:not([hidden]) { display: inline-block; }
 }
