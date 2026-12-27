@@ -152,6 +152,23 @@ details p { padding-bottom: 14px; color: var(--ink-2); }
 .again .sp { margin-bottom: 0; }
 .foot { padding-block: 32px; background: var(--sky); color: var(--ink-2); font-size: 1rem; }
 
+.foot-link { margin-top: 8px; }
+
+/* privacy.html: one column of text, the same in two languages */
+.policy-top { justify-content: space-between; align-items: center; }
+.home { display: flex; align-items: center; gap: 10px; font: 600 1.375rem/1 var(--head); color: var(--ink); text-decoration: none; padding-block: 8px; }
+.policy { padding-block: 24px 64px; }
+.policy.floor { padding-block: 56px 64px; }
+.policy:focus { outline: none; }
+.policy h1 { font-size: clamp(2rem, 1.6rem + 1.6vw, 2.75rem); }
+.policy h2 { font-size: 1.5rem; margin-top: 36px; }
+.policy p { margin-top: 12px; }
+.policy .facts { gap: 8px; margin-top: 12px; }
+.policy .facts li { color: var(--ink); }
+.steps { list-style: decimal; display: grid; gap: 8px; margin-top: 12px; padding-inline-start: 26px; }
+.steps li::marker { font-weight: 600; }
+.policy .date { color: var(--ink-2); }
+
 /* Motion off: by the system setting */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
