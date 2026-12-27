@@ -1,9 +1,22 @@
 <!doctype html>
+<!-- Two pages, one text: this one and en/index.html (English). A change in one is made in the other. -->
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
+<!-- Which language this address opens in: the one chosen with the button, else English for a browser with no Hebrew in its languages.
+     ?lang=he (the English page's button) always stays here, so the button works when nothing can be saved. -->
+<script>
+(function () {
+  if (/[?&]lang=he(&|$)/.test(location.search)) return
+  var saved = null
+  try { saved = localStorage.getItem('agentteam-lang') } catch (e) {}
+  var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'he']
+  var hebrew = list.some(function (l) { return /^(he|iw)(-|$)/i.test(l) })
+  if (saved === 'en' || (saved !== 'he' && !hebrew)) location.replace('en/' + location.search + location.hash)
+})()
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Hidden from search engines (Nir's pick 2026-12-22, chat-20261221-1945-b6bc: "מוסתר מגוגל"). To let Google find the page, delete this line. -->
+<!-- Hidden from search engines on purpose. To let Google find the site, delete this line on both home pages. -->
 <meta name="robots" content="noindex">
 <title>AgentTeam: צוות של עוזרי AI על המחשב שלכם</title>
 <meta name="description" content="צוות של עוזרי AI על המחשב שלכם">
@@ -34,6 +47,7 @@
 
 <header class="top wrap">
   <a class="top-link" href="#before">מה צריך</a>
+  <a class="lang" href="en/" data-lang="en" lang="en" hreflang="en" dir="ltr">English</a>
 </header>
 
 <main id="main">
@@ -45,7 +59,7 @@
       <p class="tagline">צוות של עוזרי <bdi>AI</bdi> על המחשב שלכם</p>
     </div>
     <div class="get">
-      <!-- DOWNLOAD LINK: the one place. site.js copies this address to the second button. -->
+      <!-- DOWNLOAD LINK: once on each page (here and in en/index.html). site.js copies this address to the second button. -->
       <a class="btn" id="download" href="https://github.com/nir123211/AgentTeam/releases/latest/download/AgentTeam-Setup.exe">הורדה ל־<bdi>Windows</bdi></a>
     </div>
   </div>
