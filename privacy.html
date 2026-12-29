@@ -6,7 +6,7 @@
 <!-- Hidden from search engines, like the home page. -->
 <meta name="robots" content="noindex">
 <title>פרטיות | Privacy: AgentTeam</title>
-<meta name="description" content="מה AgentTeam שומרת ב-Google Drive שלכם, ואיך מוחקים. What AgentTeam keeps in your Google Drive, and how to delete it.">
+<meta name="description" content="מה AgentTeam שומרת ב-Google Drive שלכם, אילו נתוני שימוש היא שולחת לנו, ואיך מוחקים. What AgentTeam keeps in your Google Drive, what usage data it sends us, and how to delete both.">
 <meta name="theme-color" content="#e4edf8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171c28" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="img/logo.svg" type="image/svg+xml">
@@ -27,8 +27,8 @@
 <article class="policy" id="he" tabindex="-1">
   <div class="wrap narrow">
     <h1>פרטיות</h1>
-    <p class="lead">מה <bdi>AgentTeam</bdi> שומרת ב־<bdi>Google Drive</bdi> שלכם כשמתחברים עם <bdi>Google</bdi>, ואיך מוחקים.</p>
-    <p>ההתחברות נועדה לדבר אחד: להמשיך עם אותו צוות במחשב אחר. היא לא חובה, ובלעדיה האפליקציה לא שומרת כלום ב־<bdi>Google Drive</bdi> שלכם.</p>
+    <p class="lead">מה <bdi>AgentTeam</bdi> שומרת ב־<bdi>Google Drive</bdi> שלכם כשמתחברים עם <bdi>Google</bdi>, אילו נתוני שימוש היא שולחת לנו, ואיך מוחקים.</p>
+    <p>ההתחברות עם <bdi>Google</bdi> נועדה לדבר אחד: להמשיך עם אותו צוות במחשב אחר. היא לא חובה, ובלעדיה האפליקציה לא שומרת כלום ב־<bdi>Google Drive</bdi> שלכם.</p>
 
     <h2>מה האפליקציה קוראת בחשבון</h2>
     <ul class="facts">
@@ -40,38 +40,52 @@
 
     <h2>מה נשמר שם</h2>
     <ul class="facts">
-      <li>הצוות: הסוכנים, ההודעות, המשימות, השיחות, הקבצים שבתיקיית הצוות, הגדרות הצוות ורשימת ההרצות.</li>
+      <li>הצוות: הסוכנים, ההודעות, המשימות, השיחות, הקבצים שבתיקיית הצוות, הגדרות הצוות (גם המזהה והמתג של מדידת השימוש) ורשימת ההרצות.</li>
       <li>שמות המחשבים שהתחברתם מהם ומתי כל אחד שמר, כדי שהצוות יעבוד רק במחשב אחד בכל פעם.</li>
     </ul>
     <p><strong>מה נשאר רק במחשב:</strong> היומנים המפורטים של ההרצות, ההתחברות ל־<bdi>Claude</bdi>, מפתח ה־<bdi>API</bdi> שבהגדרות וההתחברות ל־<bdi>Google</bdi>. קבצים ששמם מראה שיש בהם סיסמה או מפתח, כמו <bdi class="keep">.env</bdi>, לא נשמרים בחשבון. סיסמה שכתובה בתוך קובץ רגיל או בהודעה כן נשמרת.</p>
 
-    <h2>מי מקבל את זה</h2>
+    <h2>מי מקבל את מה ששמור ב־<bdi>Drive</bdi></h2>
     <ul class="facts">
-      <li>אין לנו שרת, והמידע לא מגיע אלינו. הוא עובר בחיבור מוצפן בין המחשב שלכם ל־<bdi>Drive</bdi> שלכם.</li>
-      <li>אנחנו לא מוכרים אותו, לא משתמשים בו לפרסום ולא מאמנים בו מודלים של <bdi>AI</bdi>.</li>
+      <li>הצוות ששמור ב־<bdi>Drive</bdi> ומה שהאפליקציה קוראת בחשבון ה־<bdi>Google</bdi> שלכם לא מגיעים אלינו, חוץ מהמזהה האקראי של <a href="#usage">מדידת השימוש</a>. הצוות עובר בחיבור מוצפן ישר בין המחשב שלכם ל־<bdi>Drive</bdi> שלכם.</li>
+      <li>אנחנו לא מוכרים את המידע הזה, לא משתמשים בו לפרסום ולא מאמנים בו מודלים של <bdi>AI</bdi>.</li>
       <li>הסוכנים פועלים על <bdi>Claude</bdi>. מה שסוכן קורא מהצוות נשלח ל־<bdi>Anthropic</bdi> דרך חשבון ה־<bdi>Claude</bdi> שלכם, בדיוק כמו בלי ההתחברות ל־<bdi>Google</bdi>. שם חלים התנאים של <bdi>Anthropic</bdi> וההגדרות של החשבון שלכם.</li>
     </ul>
     <p>אנחנו לא מוסיפים הצפנה משלנו לקבצים שב־<bdi>Drive</bdi>. מי שנכנס לחשבון ה־<bdi>Google</bdi> שלכם או למשתמש שלכם ב־<bdi>Windows</bdi> יכול להגיע לצוות, ולכן כדאי להפעיל ב־<bdi>Google</bdi> <a href="https://myaccount.google.com/security">אימות דו־שלבי</a>.</p>
 
-    <h2>כמה זמן זה נשמר</h2>
-    <p>הצוות נשמר בחשבון עד שאתם מוחקים אותו. מצבים קודמים שלו נשמרים 7 ימים, כדי שאפשר יהיה לחזור אחורה. משהו שמחקתם מהצוות יכול להישאר בתוך הקבצים השמורים גם אחרי זה. כדי למחוק הכול, מוחקים את כל מה ששמור בחשבון.</p>
+    <h2>כמה זמן הצוות נשמר ב־<bdi>Drive</bdi></h2>
+    <p>הצוות נשמר בחשבון עד שאתם מוחקים אותו. מצבים קודמים שלו נשמרים 7 ימים, כדי שאפשר יהיה לחזור אחורה. משהו שמחקתם מהצוות יכול להישאר בתוך הקבצים השמורים גם אחרי זה. כדי למחוק הכול מ־<bdi>Drive</bdi>, מוחקים את כל מה ששמור בחשבון.</p>
 
-    <h2>איך מוחקים</h2>
+    <h2>איך מוחקים את הצוות מ־<bdi>Drive</bdi></h2>
     <ol class="steps">
       <li>פותחים את <a href="https://drive.google.com/drive/settings">ההגדרות של <bdi>Google Drive</bdi></a> ובוחרים "ניהול אפליקציות" <bdi class="keep">(Manage apps)</bdi>.</li>
       <li>ליד <bdi>AgentTeam</bdi> לוחצים "אפשרויות" <bdi class="keep">(Options)</bdi> ואז "ניתוק מ־<bdi>Drive</bdi>" <bdi class="keep">(Disconnect from Drive)</bdi>.</li>
       <li>משאירים מסומנת את התיבה שמוחקת גם את הנתונים הנסתרים, ומאשרים.</li>
     </ol>
-    <p>זה מוחק את הצוות מהחשבון ומנתק את כל המחשבים. העותק שבכל מחשב נשאר, עד שמוחקים שם את תיקיית הצוות.</p>
+    <p>זה מוחק את הצוות מהחשבון ומנתק את כל המחשבים. העותק שבכל מחשב נשאר, עד שמוחקים שם את תיקיית הצוות. זה לא מוחק נתוני שימוש שכבר נשלחו. איך מוחקים אותם: <a href="#usage">מדידת שימוש</a>.</p>
     <p><strong>התנתקות בתוך האפליקציה</strong> מוחקת רק את ההתחברות של אותו מחשב. הצוות נשאר גם במחשב וגם בחשבון.</p>
 
     <h2>הכללים של <bdi>Google</bdi></h2>
     <p>השימוש של <bdi>AgentTeam</bdi> במידע שמתקבל מממשקי ה־<bdi>API</bdi> של <bdi>Google</bdi> עומד ב<a href="https://developers.google.com/terms/api-services-user-data-policy">מדיניות נתוני המשתמשים של שירותי ה־<bdi>API</bdi> של <bdi>Google</bdi></a>. ממשקי <bdi>Google Workspace</bdi> לא משמשים לפיתוח, לשיפור או לאימון של מודלי <bdi>AI</bdi> או למידת מכונה כלליים.</p>
 
+    <h2 id="usage">מדידת שימוש</h2>
+    <p>האפליקציה שולחת לנו נתוני שימוש בסיסיים. זה דולק מראש, אבל לא חובה: אפשר לכבות בכל רגע, והאפליקציה תעבוד בדיוק אותו דבר.</p>
+    <ul class="facts">
+      <li><strong>למה:</strong> כדי לדעת כמה אנשים משתמשים באפליקציה, אם הם ממשיכים להשתמש בה ובאילו מסכים, ולהחליט לפי זה מה לבנות. מספרים מסכמים, למשל כמה משתמשים יש, אולי נציג גם לאחרים.</li>
+      <li><strong>מה נשלח:</strong> בכל יום שבו השתמשתם באפליקציה, פעם אחת או יותר: מזהה אקראי של הצוות, התאריך, גרסת האפליקציה ואילו מסכים פתחתם, למשל המשימות או ההגדרות.</li>
+      <li><strong>מה לא נשלח:</strong> התוכן של ההודעות, המשימות, השיחות והקבצים, שמות, כתובת המייל, ומה שהאפליקציה קוראת בחשבון ה־<bdi>Google</bdi> שלכם.</li>
+      <li><strong>המזהה</strong> הוא קוד שהוגרל. הוא לא נוצר מהשם, מהמייל או מהמחשב שלכם. הוא חלק מהגדרות הצוות, ולכן אם התחברתם עם <bdi>Google</bdi> הוא נשמר עם הצוות ב־<bdi>Drive</bdi> שלכם ועובר איתו למחשב אחר.</li>
+      <li><strong>איפה זה נשמר:</strong> בשרתים של <bdi>Cloudflare</bdi>, שמאחסנת את הנתונים בשבילנו, ואולי מחוץ לישראל. כתובת ה־<bdi>IP</bdi> שלכם מגיעה ל־<bdi>Cloudflare</bdi>, כמו בכל חיבור לאינטרנט. אנחנו לא שומרים אותה, וגם לא את השעה.</li>
+      <li><strong>כמה זמן:</strong> אחרי שנה הנתונים שלפי מזהה נמחקים, ונשארים רק סיכומים בלי מזהה. עותק גיבוי יכול להישאר ב־<bdi>Cloudflare</bdi> עד 30 יום נוספים.</li>
+      <li><strong>איך מכבים:</strong> הגדרות, "מדידת שימוש". מאותו רגע לא נשלח יותר כלום. הכיבוי עובר עם הצוות גם למחשבים האחרים שלו. הוא לא מוחק את מה שכבר נשלח.</li>
+      <li><strong>איך מוחקים את מה שנשלח:</strong> מכבים, מעתיקים את המזהה שמופיע באותו מקום ושולחים אותו ל־<a class="mail" href="mailto:agentteam-app@googlegroups.com" dir="ltr">agentteam-app@googlegroups.com</a>. באותה דרך אפשר לבקש לראות את הנתונים או לתקן אותם. נטפל בבקשה, ונשתמש בכתובת שממנה כתבתם רק בשביל זה. בלי המזהה לא נוכל לדעת אילו נתונים שלכם, אז העתיקו אותו לפני שאתם מוחקים את תיקיית הצוות.</li>
+    </ul>
+    <p>אנחנו לא מוכרים את הנתונים האלה ולא משתמשים בהם לפרסום.</p>
+
     <h2>שינויים ויצירת קשר</h2>
-    <p>אם השימוש במידע מ־<bdi>Google</bdi> ישתנה, נעדכן את העמוד הזה ונבקש את הסכמתכם לפני השימוש החדש.</p>
+    <p>אם השימוש במידע מ־<bdi>Google</bdi> ישתנה, נעדכן את העמוד הזה ונבקש את הסכמתכם לפני השימוש החדש. לפני שהאפליקציה תשלח סוג נוסף של נתוני שימוש, נעדכן את העמוד הזה.</p>
     <p>שאלות: <a class="mail" href="mailto:agentteam-app@googlegroups.com" dir="ltr">agentteam-app@googlegroups.com</a></p>
-    <p class="date">עדכון אחרון: <time datetime="2026-12-26">26 בדצמבר 2026</time></p>
+    <p class="date">עדכון אחרון: <time datetime="2026-12-29">29 בדצמבר 2026</time></p>
   </div>
 </article>
 
@@ -82,8 +96,8 @@
       <a class="lang" href="#he" data-lang="he" lang="he" hreflang="he" dir="rtl">עברית</a>
     </div>
     <h1>Privacy</h1>
-    <p class="lead">What AgentTeam keeps in your Google Drive when you sign in with Google, and how to delete it.</p>
-    <p>Signing in is for one thing: going on with the same team on another computer. It is optional, and without it the app keeps nothing in your Google Drive.</p>
+    <p class="lead">What AgentTeam keeps in your Google Drive when you sign in with Google, what usage data it sends us, and how to delete both.</p>
+    <p>Signing in with Google is for one thing: going on with the same team on another computer. It is optional, and without it the app keeps nothing in your Google Drive.</p>
 
     <h2>What the app reads in your account</h2>
     <ul class="facts">
@@ -95,38 +109,52 @@
 
     <h2>What is stored there</h2>
     <ul class="facts">
-      <li>The team: the agents, messages, tasks, chats, the files in the team folder, the team’s settings and the list of runs.</li>
+      <li>The team: the agents, messages, tasks, chats, the files in the team folder, the team’s settings (including the usage-measurement ID and switch) and the list of runs.</li>
       <li>The names of the computers you signed in from and when each one saved, so that the team works on only one computer at a time.</li>
     </ul>
     <p><strong>What stays only on the computer:</strong> the detailed logs of the runs, the sign-in to Claude, the API key in the settings and the sign-in to Google. Files whose name shows that they hold a password or a key, such as <span class="keep">.env</span>, are not stored in the account. A password written inside an ordinary file or a message is.</p>
 
-    <h2>Who gets it</h2>
+    <h2>Who gets what is stored in Drive</h2>
     <ul class="facts">
-      <li>We have no server, and the data doesn’t reach us. It goes over an encrypted connection between your computer and your own Drive.</li>
-      <li>We don’t sell it, use it for advertising or train AI models with it.</li>
+      <li>The team stored in Drive and what the app reads in your Google account don’t reach us, except for the random ID of the <a href="#usage-en">usage measurement</a>. The team goes over an encrypted connection directly between your computer and your own Drive.</li>
+      <li>We don’t sell this information, use it for advertising or train AI models with it.</li>
       <li>The agents run on Claude. What an agent reads from the team is sent to Anthropic through your own Claude account, just as it is without signing in with Google. Anthropic’s terms and your account’s settings apply there.</li>
     </ul>
     <p>We add no encryption of our own to the files in Drive. Whoever gets into your Google account or your Windows user can reach the team, so it is worth turning on Google’s <a href="https://myaccount.google.com/security">2-Step Verification</a>.</p>
 
-    <h2>How long it is kept</h2>
-    <p>The team is kept in the account until you delete it. Its earlier states are kept for 7 days, so that it is possible to go back. Something you deleted from the team can remain inside the saved files after that too. To delete everything, delete all that is stored in the account.</p>
+    <h2>How long the team is kept in Drive</h2>
+    <p>The team is kept in the account until you delete it. Its earlier states are kept for 7 days, so that it is possible to go back. Something you deleted from the team can remain inside the saved files after that too. To delete everything from Drive, delete all that is stored in the account.</p>
 
-    <h2>How to delete it</h2>
+    <h2>How to delete the team from Drive</h2>
     <ol class="steps">
       <li>Open <a href="https://drive.google.com/drive/settings">Google Drive’s settings</a> and choose “Manage apps”.</li>
       <li>Next to AgentTeam, click “Options” and then “Disconnect from Drive”.</li>
       <li>Leave the box that also deletes the hidden app data ticked, and confirm.</li>
     </ol>
-    <p>This deletes the team from the account and signs out every computer. The copy on each computer stays, until you delete the team folder there.</p>
+    <p>This deletes the team from the account and signs out every computer. The copy on each computer stays, until you delete the team folder there. This does not delete usage data already sent. To delete that, see <a href="#usage-en">Usage measurement</a>.</p>
     <p><strong>Signing out in the app</strong> deletes only that computer’s sign-in. The team stays both on the computer and in the account.</p>
 
     <h2>Google’s rules</h2>
     <p>AgentTeam’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>. Google Workspace APIs are not used to develop, improve, or train non-personalized AI and/or ML models.</p>
 
+    <h2 id="usage-en">Usage measurement</h2>
+    <p>The app sends us basic usage data. It is on from the start, but optional: you can turn it off at any time, and the app will work exactly the same.</p>
+    <ul class="facts">
+      <li><strong>Why:</strong> to know how many people use the app, whether they keep using it and which screens they use, and to decide what to build from that. We may also show totals, such as the number of users, to others.</li>
+      <li><strong>What is sent:</strong> on each day you used the app, once or more: a random ID of the team, the date, the app’s version and which screens you opened, such as Tasks or Settings.</li>
+      <li><strong>What is not sent:</strong> the content of messages, tasks, chats and files, names, your email address, and what the app reads in your Google account.</li>
+      <li><strong>The ID</strong> is a randomly generated code. It is not made from your name, email or computer. It is part of the team’s settings, so if you signed in with Google it is stored with the team in your Drive and moves with it to another computer.</li>
+      <li><strong>Where it is kept:</strong> on the servers of Cloudflare, which hosts the data for us, possibly outside Israel. Your IP address reaches Cloudflare, as with any internet connection. We don’t store it, nor the time of day.</li>
+      <li><strong>How long:</strong> after a year the data kept by ID is deleted, and only totals without an ID remain. A backup copy can stay at Cloudflare for up to 30 more days.</li>
+      <li><strong>How to turn it off:</strong> Settings, “Usage measurement”. From then on nothing more is sent. The choice moves with the team to its other computers too. It does not delete what was already sent.</li>
+      <li><strong>How to delete what was sent:</strong> turn it off, copy the ID shown in the same place and send it to <a class="mail" href="mailto:agentteam-app@googlegroups.com">agentteam-app@googlegroups.com</a>. You can ask to see or correct the data the same way. We will handle the request, and use the address you wrote from only for that. Without the ID we can’t tell which data is yours, so copy it before you delete the team folder.</li>
+    </ul>
+    <p>We don’t sell this data or use it for advertising.</p>
+
     <h2>Changes and contact</h2>
-    <p>If the use of data from Google changes, we will update this page and ask for your consent before the new use.</p>
+    <p>If the use of data from Google changes, we will update this page and ask for your consent before the new use. Before the app sends another kind of usage data, we will update this page.</p>
     <p>Questions: <a class="mail" href="mailto:agentteam-app@googlegroups.com">agentteam-app@googlegroups.com</a></p>
-    <p class="date">Last updated: <time datetime="2026-12-26">December 26, 2026</time></p>
+    <p class="date">Last updated: <time datetime="2026-12-29">December 29, 2026</time></p>
   </div>
 </article>
 </main>
