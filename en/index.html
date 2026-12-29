@@ -1,8 +1,12 @@
 <!doctype html>
 <!-- Two pages, one text: this one and ../index.html (Hebrew). A change in one is made in the other. -->
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-os="windows">
 <head>
 <meta charset="utf-8">
+<!-- Which download button is the big one (style.css, "Download buttons"): Windows, or Linux on a Linux computer. Android and ChromeOS aren't Linux here. -->
+<script>
+if (/Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent)) document.documentElement.dataset.os = 'linux'
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Hidden from search engines on purpose. To let Google find the site, delete this line on both home pages. -->
 <meta name="robots" content="noindex">
@@ -46,8 +50,14 @@
       <p class="tagline">A team of AI assistants on your computer</p>
     </div>
     <div class="get">
-      <!-- DOWNLOAD LINK: once on each page (here and in ../index.html). site.js copies this address to the second button. -->
-      <a class="btn" id="download" href="https://github.com/nir123211/AgentTeam/releases/latest/download/AgentTeam-Setup.exe">Download for Windows</a>
+      <!-- DOWNLOAD LINKS: once on each page (here and in ../index.html). site.js copies the addresses to the second pair of buttons. -->
+      <div class="btns">
+        <a class="btn" data-for="windows" id="download" href="https://github.com/nir123211/AgentTeam/releases/latest/download/AgentTeam-Setup.exe">Download for Windows</a>
+        <a class="btn" data-for="linux" id="download-linux" href="https://github.com/nir123211/AgentTeam/releases/latest/download/AgentTeam-Linux.deb">Download for Linux</a>
+        <p class="get-note" data-for="linux">
+          For Ubuntu 24.04 or later. <a class="keep" href="#linux">How to install</a>
+        </p>
+      </div>
     </div>
   </div>
 
@@ -162,7 +172,7 @@
   <div class="wrap narrow">
     <h2 id="h-before">What you need</h2>
     <ul class="facts">
-      <li>Windows 10 or 11.</li>
+      <li>A computer with Windows 10 or 11, or with <span class="keep">Ubuntu 24.04</span> or later.</li>
       <li>A Claude Pro plan or higher.</li>
     </ul>
     <div class="access">
@@ -174,14 +184,23 @@
       <p>The installer isn’t digitally signed. If you downloaded it from this page, click <span class="keep">“More info”</span> and then <span class="keep">“Run anyway”</span>.</p>
       <p>If Smart App Control is on, it may block the installation completely. It isn’t worth turning it off for this.</p>
     </details>
+    <details id="linux">
+      <summary>How do I install it on Linux?</summary>
+      <p>You need Ubuntu 24.04 or later, on a 64-bit computer with an Intel or AMD processor. Open a terminal in the folder that holds the file you downloaded, and run:</p>
+      <pre class="cmd" dir="ltr"><code>sudo apt install <span class="keep">./AgentTeam-Linux.deb</span></code></pre>
+      <p>The installation and every update ask for your computer’s password.</p>
+    </details>
     <details>
       <summary>Do I need to install anything else?</summary>
-      <p>Claude Code and Git. If they are missing, the app shows a button to install them. You sign in inside Claude’s own window.</p>
+      <p>Claude Code, and on Windows also Git. If they are missing, the app shows a button to install them. You sign in inside Claude’s own window.</p>
     </details>
     <div class="again">
       <span class="sp coffee" data-who="agent-manager" aria-hidden="true"></span>
       <div class="get">
-        <a class="btn" data-download href="#download">Download for Windows</a>
+        <div class="btns">
+          <a class="btn" data-for="windows" data-download href="#download">Download for Windows</a>
+          <a class="btn" data-for="linux" data-download href="#download-linux">Download for Linux</a>
+        </div>
       </div>
     </div>
   </div>

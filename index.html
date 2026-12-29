@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- Two pages, one text: this one and en/index.html (English). A change in one is made in the other. -->
-<html lang="he" dir="rtl">
+<html lang="he" dir="rtl" data-os="windows">
 <head>
 <meta charset="utf-8">
 <!-- Which language this address opens in: the one chosen with the button, else English for a browser with no Hebrew in its languages.
@@ -14,6 +14,10 @@
   var hebrew = list.some(function (l) { return /^(he|iw)(-|$)/i.test(l) })
   if (saved === 'en' || (saved !== 'he' && !hebrew)) location.replace('en/' + location.search + location.hash)
 })()
+</script>
+<!-- Which download button is the big one (style.css, "Download buttons"): Windows, or Linux on a Linux computer. Android and ChromeOS aren't Linux here. -->
+<script>
+if (/Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent)) document.documentElement.dataset.os = 'linux'
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Hidden from search engines on purpose. To let Google find the site, delete this line on both home pages. -->
@@ -59,8 +63,14 @@
       <p class="tagline">צוות של עוזרי <bdi>AI</bdi> על המחשב שלכם</p>
     </div>
     <div class="get">
-      <!-- DOWNLOAD LINK: once on each page (here and in en/index.html). site.js copies this address to the second button. -->
-      <a class="btn" id="download" href="https://github.com/nir123211/AgentTeam/releases/latest/download/AgentTeam-Setup.exe">הורדה ל־<bdi>Windows</bdi></a>
+      <!-- DOWNLOAD LINKS: once on each page (here and in en/index.html). site.js copies the addresses to the second pair of buttons. -->
+      <div class="btns">
+        <a class="btn" data-for="windows" id="download" href="https://github.com/nir123211/AgentTeam/releases/latest/download/AgentTeam-Setup.exe">הורדה ל־<bdi>Windows</bdi></a>
+        <a class="btn" data-for="linux" id="download-linux" href="https://github.com/nir123211/AgentTeam/releases/latest/download/AgentTeam-Linux.deb">הורדה ל־<bdi>Linux</bdi></a>
+        <p class="get-note" data-for="linux">
+          ל־<bdi>Ubuntu 24.04</bdi> ומעלה. <a class="keep" href="#linux">איך מתקינים</a>
+        </p>
+      </div>
     </div>
   </div>
 
@@ -175,7 +185,7 @@
   <div class="wrap narrow">
     <h2 id="h-before">מה צריך</h2>
     <ul class="facts">
-      <li><bdi>Windows 10</bdi> או <bdi>11</bdi>.</li>
+      <li>מחשב עם <bdi>Windows 10</bdi> או <bdi>11</bdi>, או עם <bdi class="keep">Ubuntu 24.04</bdi> ומעלה.</li>
       <li>מנוי <bdi>Claude Pro</bdi> ומעלה.</li>
     </ul>
     <div class="access">
@@ -187,14 +197,23 @@
       <p>קובץ ההתקנה לא חתום דיגיטלית. אם הורדתם אותו מהדף הזה, לוחצים "מידע נוסף" <bdi class="keep">(More info)</bdi> ואז "הפעל בכל זאת" <bdi class="keep">(Run anyway)</bdi>.</p>
       <p>אם <bdi>Smart App Control</bdi> פעיל במחשב, ייתכן שההתקנה תיחסם לגמרי. לא כדאי לכבות אותו בשביל זה.</p>
     </details>
+    <details id="linux">
+      <summary>איך מתקינים ב־<bdi>Linux</bdi>?</summary>
+      <p>צריך <bdi>Ubuntu 24.04</bdi> ומעלה, במחשב <bdi>64</bdi> ביט עם מעבד <bdi>Intel</bdi> או <bdi>AMD</bdi>. פותחים מסוף <bdi class="keep">(Terminal)</bdi> בתיקייה שבה נמצא הקובץ שהורדתם, ומריצים:</p>
+      <pre class="cmd" dir="ltr"><code>sudo apt install <span class="keep">./AgentTeam-Linux.deb</span></code></pre>
+      <p>ההתקנה וכל עדכון מבקשים את סיסמת המחשב.</p>
+    </details>
     <details>
       <summary>צריך להתקין עוד משהו?</summary>
-      <p><bdi>Claude Code</bdi> ו־<bdi>Git</bdi>. אם הם חסרים, האפליקציה תציג כפתור להתקנה. ההתחברות נעשית בחלון של <bdi>Claude</bdi>.</p>
+      <p><bdi>Claude Code</bdi>, וב־<bdi>Windows</bdi> גם <bdi>Git</bdi>. אם הם חסרים, האפליקציה תציג כפתור להתקנה. ההתחברות נעשית בחלון של <bdi>Claude</bdi>.</p>
     </details>
     <div class="again">
       <span class="sp coffee" data-who="agent-manager" aria-hidden="true"></span>
       <div class="get">
-        <a class="btn" data-download href="#download">הורדה ל־<bdi>Windows</bdi></a>
+        <div class="btns">
+          <a class="btn" data-for="windows" data-download href="#download">הורדה ל־<bdi>Windows</bdi></a>
+          <a class="btn" data-for="linux" data-download href="#download-linux">הורדה ל־<bdi>Linux</bdi></a>
+        </div>
       </div>
     </div>
   </div>
